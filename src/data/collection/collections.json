@@ -17,5 +17,11 @@
 		"title": "Volt",
 		"description": "Лінійка концептуального електротранспорту для автомобільної візуалізації, реклами й конфігураторів.",
 		"image": "models/concept-car-1.jpg"
+	},
+	{
+		"slug": "vroom",
+		"title": "VRoom",
+		"description": "Меблі та інтер'єр для застосунку VRoom: столи, крісла, тумби, холодильники, кухонна та сантехнічна техніка.",
+		"image": "https://cdn-it.webart.work/assetka/aca6c923-b714-4eb5-93e5-682c7371c640/original.png"
 	}
 ]
