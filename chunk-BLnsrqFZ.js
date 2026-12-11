@@ -1,0 +1,1 @@
+import{W as D}from"./main-BZK5Y2YL.js";var r=D(`AssetraProject`);export{r as t};
